@@ -1,0 +1,15 @@
+C:\Users\benja\Documents\GitHub\osu\MyConsoleApp\bin\Debug\net9.0\MyConsoleApp.exe
+C:\Users\benja\Documents\GitHub\osu\MyConsoleApp\bin\Debug\net9.0\MyConsoleApp.deps.json
+C:\Users\benja\Documents\GitHub\osu\MyConsoleApp\bin\Debug\net9.0\MyConsoleApp.runtimeconfig.json
+C:\Users\benja\Documents\GitHub\osu\MyConsoleApp\bin\Debug\net9.0\MyConsoleApp.dll
+C:\Users\benja\Documents\GitHub\osu\MyConsoleApp\bin\Debug\net9.0\MyConsoleApp.pdb
+C:\Users\benja\Documents\GitHub\osu\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\benja\Documents\GitHub\osu\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.AssemblyInfoInputs.cache
+C:\Users\benja\Documents\GitHub\osu\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.AssemblyInfo.cs
+C:\Users\benja\Documents\GitHub\osu\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\benja\Documents\GitHub\osu\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.sourcelink.json
+C:\Users\benja\Documents\GitHub\osu\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.dll
+C:\Users\benja\Documents\GitHub\osu\MyConsoleApp\obj\Debug\net9.0\refint\MyConsoleApp.dll
+C:\Users\benja\Documents\GitHub\osu\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.pdb
+C:\Users\benja\Documents\GitHub\osu\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.genruntimeconfig.cache
+C:\Users\benja\Documents\GitHub\osu\MyConsoleApp\obj\Debug\net9.0\ref\MyConsoleApp.dll
